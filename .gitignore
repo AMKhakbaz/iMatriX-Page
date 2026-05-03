@@ -7,7 +7,7 @@
 # Environment
 .env
 .env.local
-*.env.*
+.env.*
 
 # Editors
 .vscode/
@@ -20,6 +20,11 @@ venv/
 __pycache__/
 .mypy_cache/
 .pytest_cache/
+coverage/
+htmlcov/
+.coverage
+
+# Build artifacts
 dist/
 build/
 target/
@@ -28,22 +33,6 @@ target/
 # OS generated files
 .DS_Store
 Thumbs.db
-
-# Compiled files
-*.pyc
-*.class
-*.o
-*.exe
-*.dll
-*.so
-*.a
-*.obj
-*.out
-
-# Coverage
-coverage/
-htmlcov/
-.coverage
 
 # Compressed files
 *.zip
