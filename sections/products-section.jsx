@@ -1,6 +1,6 @@
 import Link from 'next/link';
 import { motion } from 'framer-motion';
-import { ArrowRightIcon, BarChart3Icon, FileSpreadsheetIcon, MessageSquareIcon, MapIcon, PresentationIcon, SlidersHorizontalIcon, SearchCheckIcon, LibraryIcon } from 'lucide-react';
+import { ArrowRightIcon, BarChart3Icon, FileSpreadsheetIcon, MessageSquareIcon, MapIcon, PresentationIcon, SlidersHorizontalIcon, SearchCheckIcon, LibraryIcon, LayersIcon } from 'lucide-react';
 import SectionTitle from '@/components/section-title';
 import { products } from '@/lib/products';
 
@@ -8,6 +8,7 @@ const icons = {
     presentation: PresentationIcon,
     report: FileSpreadsheetIcon,
     engineer: SlidersHorizontalIcon,
+    stories: LayersIcon,
     chat: MessageSquareIcon,
     geo: MapIcon,
     xgap: SearchCheckIcon,

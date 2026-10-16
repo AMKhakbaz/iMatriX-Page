@@ -4,7 +4,7 @@ import { docs, docSlugs } from '@/lib/docs-content';
 
 export const metadata = {
     title: 'Docs — iMatriX',
-    description: 'Usage guides for the iMatriX Presentation Panel and iX Report.',
+    description: 'Usage guides for the iMatriX Presentation Panel, iX Report, iX Engineer and Stories.',
 };
 
 export default function DocsIndex() {

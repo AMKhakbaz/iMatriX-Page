@@ -8,7 +8,7 @@ export default function FaqSection() {
     // Frequently asked questions about the iMatriX platform. Feel free to add or adjust entries.
     const data = [
         { question: 'What is iMatriX?', answer: 'iMatriX is one place to work with your data: build live dashboards, spreadsheet reports and slide decks, and share them with your team.' },
-        { question: 'What can I do with it today?', answer: 'The Presentation Panel turns charts into slide decks you can present and export. iX Report delivers fresh spreadsheet reports on demand or by email. More tools are on the way: iX Engineer, iX Chat, Geo, XGap and MetaMatriX.' },
+        { question: 'What can I do with it today?', answer: 'The Presentation Panel turns charts into slide decks you can present and export. iX Report delivers fresh spreadsheet reports on demand or by email. iX Engineer lets you build your own charts and dashboards, and Stories presents dashboards in order. More tools are on the way: iX Chat, Geo, XGap and MetaMatriX.' },
         { question: 'Do I need technical skills?', answer: 'No. Everything is point-and-click. Writing a query is only needed if you build your own reports, and the guides walk you through it.' },
         { question: 'Who can see my work?', answer: 'Only you, until you share it. You choose people by name and decide whether they can view or edit. Access to data always follows each person’s own permissions.' },
         { question: 'How do I get access?', answer: 'Ask your administrator for an account and the access level you need, or use the contact section to talk to us.' },
