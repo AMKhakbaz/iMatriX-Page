@@ -1,21 +1,21 @@
 'use client';
 
 import FaqSection from '@/sections/faq-section';
-import Features from '@/sections/features';
 import HeroSection from '@/sections/hero-section';
-import WorkflowSteps from '@/sections/workflow-steps';
+import ProductsSection from '@/sections/products-section';
+import HowItWorks from '@/sections/how-it-works';
 import TeamSection from '@/sections/team-section';
-import AboutSection from '@/sections/about-section';
+import ContactSection from '@/sections/contact-section';
 
 export default function Page() {
     return (
         <main className='px-4'>
             <HeroSection />
-            <Features />
-            <WorkflowSteps />
+            <ProductsSection />
+            <HowItWorks />
             <TeamSection />
-            <AboutSection />
             <FaqSection />
+            <ContactSection />
         </main>
     );
 }

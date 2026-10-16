@@ -30,7 +30,7 @@ export default function HeroSection() {
                     viewport={{ once: true }}
                     transition={{ delay: 0.2, type: "spring", stiffness: 320, damping: 70, mass: 1 }}
                 >
-                    <p className="text-sm md:text-base text-gray-200 text-center">Market intelligence, reimagined – live, AI-driven, and actionable.</p>
+                    <p className="text-sm md:text-base text-gray-200 text-center">From raw data to decisions you can present.</p>
                 </motion.div>
                 {/* Main headline emphasising the iMatriX brand */}
                 <motion.h1
@@ -59,7 +59,7 @@ export default function HeroSection() {
                     viewport={{ once: true }}
                     transition={{ delay: 0.2, type: "spring", stiffness: 320, damping: 70, mass: 1 }}
                 >
-                    A full‑stack operations and analytics platform that unifies market research execution and AI‑driven insights under one roof.
+                    Build live reports, slide decks and dashboards from your data, then share them with your team, in one place.
                 </motion.p>
 
                 {/* Single call-to-action directing users to the iMatriX product login */}
@@ -71,12 +71,15 @@ export default function HeroSection() {
                     transition={{ type: "spring", stiffness: 320, damping: 70, mass: 1 }}
                 >
                     <a
-                        href="https://imatrix.ir/login"
+                        href="https://panel.imatrix.ir/login"
                         className="btn glass py-3 px-6 text-center"
                         target="_blank"
                         rel="noopener noreferrer"
                     >
                         Log In
+                    </a>
+                    <a href="#products" className="btn py-3 px-6 text-center ml-3 hover:bg-white/10">
+                        Explore
                     </a>
                 </motion.div>
             </motion.section>

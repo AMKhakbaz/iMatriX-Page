@@ -7,35 +7,16 @@ export default function FaqSection() {
     const [isOpen, setIsOpen] = useState(false);
     // Frequently asked questions about the iMatriX platform. Feel free to add or adjust entries.
     const data = [
-        {
-            question: 'What is iMatriX?',
-            answer: 'iMatriX is an integrated operations and analytics platform that unifies market research execution, quality control, analytics and reporting into a single window.',
-        },
-        {
-            question: 'How is iMatriX different from generic data platforms?',
-            answer: 'iMatriX is purpose‑built for market research workflows. It combines field data collection, data engineering, AI-driven analytics and map‑centric dashboards in one ecosystem.',
-        },
-        {
-            question: 'Can iMatriX be customized for my project?',
-            answer: 'Yes. Our team tailors workflows, analytics pipelines and reporting layers to each client’s business question and project scope.',
-        },
-        {
-            question: 'How secure is my data?',
-            answer: 'Data governance and security are core to iMatriX. All collected information is stored in traceable databases with strict access control.',
-        },
-        {
-            question: 'How do I start working with you?',
-            answer: 'Simply get in touch via the contact section. We will discuss your research objectives and design a solution that meets your needs.',
-        },
-        {
-            question: 'Who are the people behind iMatriX?',
-            answer: 'The core team brings a blend of statistics, engineering and market research expertise:\n\n• Hosein Nematolahi – project owner and planner; specialist in market research and dashboard design.\n• Amir Mohammad Khakbaz – executive & AI lead; statistics student and ML specialist focused on geo‑based dashboards.\n• Somayye Adine – developer; mathematical statistics student and ML/software specialist.\n• Saber Sadeghi Sefat – database & reporting specialist; computer engineer focusing on database design and SQL‑based reporting.',
-        },
+        { question: 'What is iMatriX?', answer: 'iMatriX is one place to work with your data: build live dashboards, spreadsheet reports and slide decks, and share them with your team.' },
+        { question: 'What can I do with it today?', answer: 'The Presentation Panel turns charts into slide decks you can present and export. iX Report delivers fresh spreadsheet reports on demand or by email. More tools are on the way: iX Engineer, iX Chat, Geo, XGap and MetaMatriX.' },
+        { question: 'Do I need technical skills?', answer: 'No. Everything is point-and-click. Writing a query is only needed if you build your own reports, and the guides walk you through it.' },
+        { question: 'Who can see my work?', answer: 'Only you, until you share it. You choose people by name and decide whether they can view or edit. Access to data always follows each person’s own permissions.' },
+        { question: 'How do I get access?', answer: 'Ask your administrator for an account and the access level you need, or use the contact section to talk to us.' },
+        { question: 'Who is behind iMatriX?', answer: 'A small team of statisticians, engineers and market-research specialists. You can meet them in the Team section.' },
     ];
-
     return (
         <section id='faq' className='mt-32'>
-            <SectionTitle title="Frequently Asked Questions" description="Answers to common questions about iMatriX and our services." />
+            <SectionTitle title="Frequently Asked Questions" description="Quick answers about iMatriX." />
             <div className='mx-auto mt-12 space-y-4 w-full max-w-xl'>
                 {data.map((item, index) => (
                     <motion.div key={index} className='flex flex-col glass rounded-md'

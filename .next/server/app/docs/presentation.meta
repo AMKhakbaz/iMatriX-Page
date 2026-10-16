@@ -1,0 +1,17 @@
+{
+  "headers": {
+    "x-nextjs-stale-time": "300",
+    "x-nextjs-prerender": "1",
+    "x-next-cache-tags": "_N_T_/layout,_N_T_/(public-pages)/layout,_N_T_/(public-pages)/docs/layout,_N_T_/(public-pages)/docs/[slug]/layout,_N_T_/(public-pages)/docs/[slug]/page,_N_T_/docs/presentation"
+  },
+  "segmentPaths": [
+    "/_tree",
+    "/_full",
+    "/!KHB1YmxpYy1wYWdlcyk/docs/$d$slug/__PAGE__",
+    "/!KHB1YmxpYy1wYWdlcyk/docs/$d$slug",
+    "/!KHB1YmxpYy1wYWdlcyk/docs",
+    "/!KHB1YmxpYy1wYWdlcyk",
+    "/_index",
+    "/_head"
+  ]
+}

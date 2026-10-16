@@ -8,12 +8,12 @@ export default function Footer() {
     // Footer navigation links to sections of the page.
     const links = [
         { name: 'Home', href: '/' },
-        { name: 'What We Do', href: '#whatwedo' },
-        { name: 'Process', href: '#process' },
-        { name: 'Team', href: '#team' },
-        { name: 'About', href: '#about' },
-        { name: 'FAQ', href: '#faq' },
-        { name: 'Contact', href: '#contact' },
+        { name: 'Products', href: '/#products' },
+        { name: 'How it works', href: '/#how' },
+        { name: 'Docs', href: '/docs' },
+        { name: 'Team', href: '/#team' },
+        { name: 'FAQ', href: '/#faq' },
+        { name: 'Contact', href: '/#contact' },
     ];
     return (
         <motion.footer className="flex flex-col items-center px-4 md:px-16 lg:px-24 justify-center w-full pt-16 mt-40 glass border-0"
@@ -42,7 +42,7 @@ export default function Footer() {
             </div>
             <hr className="w-full border-white/20 mt-6" />
             <div className="flex flex-col md:flex-row items-center w-full justify-between gap-4 py-4">
-                <p>iMatriX — integrated research & analytics platform</p>
+                <p>iMatriX — reports, presentations and dashboards from your data</p>
                 <p>Copyright © 2026 iMatriX. All rights reserved.</p>
             </div>
         </motion.footer>

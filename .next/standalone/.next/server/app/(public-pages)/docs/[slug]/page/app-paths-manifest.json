@@ -1,0 +1,3 @@
+{
+  "/(public-pages)/docs/[slug]/page": "app/(public-pages)/docs/[slug]/page.js"
+}

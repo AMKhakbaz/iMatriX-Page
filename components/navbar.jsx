@@ -15,12 +15,12 @@ export default function Navbar() {
     // Navigation items correspond to sections of the iMatriX site.
     const links = [
         { name: 'Home', href: '/' },
-        { name: 'What We Do', href: '#whatwedo' },
-        { name: 'Process', href: '#process' },
-        { name: 'Team', href: '#team' },
-        { name: 'About', href: '#about' },
-        { name: 'FAQ', href: '#faq' },
-        { name: 'Contact', href: '#team' },
+        { name: 'Products', href: '/#products' },
+        { name: 'How it works', href: '/#how' },
+        { name: 'Docs', href: '/docs' },
+        { name: 'Team', href: '/#team' },
+        { name: 'FAQ', href: '/#faq' },
+        { name: 'Contact', href: '/#contact' },
     ];
 
     useEffect(() => {
