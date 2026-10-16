@@ -12,6 +12,7 @@ export default function VideoSlot({ name, className = '' }) {
                     className='size-full object-cover'
                     src={item.src}
                     poster={item.poster || undefined}
+                    muted
                     controls
                     playsInline
                     preload='metadata'
