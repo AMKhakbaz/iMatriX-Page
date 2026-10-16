@@ -28,8 +28,9 @@ export default function HowItWorks() {
                     </motion.div>
                 ))}
             </div>
-            <div className='max-w-3xl mx-auto mt-12 px-2 md:px-6'>
-                <VideoSlot name='overview' />
+            <div className='grid md:grid-cols-2 gap-6 max-w-6xl mx-auto mt-12 px-2 md:px-6'>
+                <div><VideoSlot name='presentation' /><p className='mt-3 text-center text-gray-100'>Presentation Panel</p></div>
+                <div><VideoSlot name='report' /><p className='mt-3 text-center text-gray-100'>iX Report</p></div>
             </div>
         </section>
     );
