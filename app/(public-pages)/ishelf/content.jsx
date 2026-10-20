@@ -43,6 +43,7 @@ const ai = [
 const showcases = [
     { video: 'share', title: 'Every metric, one live dashboard', points: ['Filter anything: format, region or wave, and every chart updates at once.', 'Compare brands: Share of Shelf and Share of Voice side by side.', 'Share it: send a link, schedule an email or present it.'] },
     { video: 'geo', title: 'See where you win, city by city', points: ['Geographic view: brand share by city and store type.', 'Heat map: strong and weak spots at a glance.', 'Written insight: the key gap is called out for you.'] },
+    { video: 'map', title: 'Explore every KPI on the map', points: ['Many layers: provinces, stores and density, each with its own KPIs.', 'Filter anything: brand, format or wave, and the map redraws at once.', 'Details on click: open any area for its KPIs and store-level data.'] },
     { video: 'trend', title: 'Track every wave, spot every shift', points: ['Trends by wave: months of share, by brand.', 'Promo impact: see what a campaign really moved.', 'Availability: on-shelf availability at a glance.'] },
 ];
 
@@ -106,6 +107,11 @@ export default function IShelfContent() {
                 <div className='grid md:grid-cols-3 gap-6 mt-10 max-w-6xl mx-auto px-2 md:px-6'>
                     {problems.map((p, i) => <Card key={p.title} {...p} i={i} />)}
                 </div>
+            </section>
+
+            <section className='mt-32 max-w-6xl mx-auto px-2 md:px-6'>
+                <SectionTitle title='Every province. One live picture.' description='Field teams in all 31 provinces photograph shelves on their phones. The photos reach our servers, AI and quality control process them, and the results appear on your desktop in live dashboards.' />
+                <div className='mt-10'><Clip name='nation' label='Data flowing from stores in all 31 provinces to your dashboards' /></div>
             </section>
 
             <section className='mt-32'>
