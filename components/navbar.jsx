@@ -17,6 +17,7 @@ export default function Navbar() {
         { name: 'Home', href: '/' },
         { name: 'Products', href: '/#products' },
         { name: 'How it works', href: '/#how' },
+        { name: 'iShelF', href: '/ishelf' },
         { name: 'Docs', href: '/docs' },
         { name: 'Team', href: '/#team' },
         { name: 'FAQ', href: '/#faq' },
